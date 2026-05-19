@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IntegrationTesting/IntegrationTesting.csproj" Id="7ae10a9a-e91f-42c7-9ad3-922ff6a44556" />
+  <Project Path="Project/Project.csproj" />
+  <Project Path="UnitTesting/UnitTesting.csproj" Id="0c228826-7da7-492c-9b4f-bdda86944949" />
+</Solution>
